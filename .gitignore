@@ -1,0 +1,31 @@
+# Python
+# Ignore virtual environment directories
+.venv/
+venv/
+env/
+.env/
+
+# Byte-code files
+*.pyc
+__pycache__/
+
+# Editor/IDE-specific files and directories
+.vscode/
+.idea/
+*.swp
+*~
+
+# Miscellaneous
+# Logs and database files
+*.log
+*.sqlite
+*.db
+
+# OS-specific files
+.DS_Store # macOS
+Thumbs.db # Windows
+
+# Dependency management
+# You should commit your requirements.txt or equivalent lock file (e.g., pyproject.toml)
+# so others can recreate the environment, but ignore generated files.
+pip-selfcheck.json
